@@ -1,0 +1,1009 @@
+{
+  "schema_version": 1,
+  "name": "学习反馈循环 · 同一张练习卡",
+  "output": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "crf": 18
+  },
+  "palette": {
+    "ink": "#173748",
+    "flow": "#408b92",
+    "accent": "#bc7832",
+    "paper": "#f8faf9",
+    "muted": "#71828a",
+    "tank": "#cddbdc",
+    "water": "#55b8c9",
+    "shadow": "#dae4e6",
+    "board": "#eef3f3"
+  },
+  "fonts": {
+    "title": {
+      "file": "../assets/fonts/SourceHanSansSC-Light.otf",
+      "index": 0
+    },
+    "body": {
+      "file": "../assets/fonts/SourceHanSansSC-Regular.otf",
+      "index": 0
+    }
+  },
+  "scene": {
+    "relation": "loop",
+    "plate": null,
+    "objects": [
+      {
+        "id": "station-1",
+        "name": "尝试",
+        "anchor": [
+          510,
+          465
+        ],
+        "shapes": [
+          {
+            "type": "rectangle",
+            "box": [
+              260,
+              353,
+              760,
+              577
+            ],
+            "fill": "board",
+            "radius": 24
+          },
+          {
+            "type": "rectangle",
+            "box": [
+              280,
+              371,
+              740,
+              559
+            ],
+            "fill": "paper",
+            "radius": 16
+          }
+        ]
+      },
+      {
+        "id": "station-2",
+        "name": "反馈",
+        "anchor": [
+          1380,
+          465
+        ],
+        "shapes": [
+          {
+            "type": "rectangle",
+            "box": [
+              1130,
+              353,
+              1630,
+              577
+            ],
+            "fill": "board",
+            "radius": 24
+          },
+          {
+            "type": "rectangle",
+            "box": [
+              1150,
+              371,
+              1610,
+              559
+            ],
+            "fill": "paper",
+            "radius": 16
+          }
+        ]
+      },
+      {
+        "id": "station-3",
+        "name": "修正",
+        "anchor": [
+          1380,
+          780
+        ],
+        "shapes": [
+          {
+            "type": "rectangle",
+            "box": [
+              1130,
+              668,
+              1630,
+              892
+            ],
+            "fill": "board",
+            "radius": 24
+          },
+          {
+            "type": "rectangle",
+            "box": [
+              1150,
+              686,
+              1610,
+              874
+            ],
+            "fill": "paper",
+            "radius": 16
+          }
+        ]
+      },
+      {
+        "id": "station-4",
+        "name": "再试",
+        "anchor": [
+          510,
+          780
+        ],
+        "shapes": [
+          {
+            "type": "rectangle",
+            "box": [
+              260,
+              668,
+              760,
+              892
+            ],
+            "fill": "board",
+            "radius": 24
+          },
+          {
+            "type": "rectangle",
+            "box": [
+              280,
+              686,
+              740,
+              874
+            ],
+            "fill": "paper",
+            "radius": 16
+          }
+        ]
+      },
+      {
+        "id": "exercise",
+        "name": "练习卡 01（全片同一对象）",
+        "anchor": [
+          510,
+          640
+        ],
+        "motion": [
+          {
+            "time": 0,
+            "xy": [
+              510,
+              640
+            ]
+          },
+          {
+            "time": 4,
+            "xy": [
+              510,
+              640
+            ]
+          },
+          {
+            "time": 7,
+            "xy": [
+              510,
+              465
+            ]
+          },
+          {
+            "time": 10,
+            "xy": [
+              510,
+              465
+            ]
+          },
+          {
+            "time": 12,
+            "xy": [
+              1380,
+              465
+            ]
+          },
+          {
+            "time": 16,
+            "xy": [
+              1380,
+              465
+            ]
+          },
+          {
+            "time": 18,
+            "xy": [
+              1380,
+              780
+            ]
+          },
+          {
+            "time": 21,
+            "xy": [
+              1380,
+              780
+            ]
+          },
+          {
+            "time": 23,
+            "xy": [
+              510,
+              780
+            ]
+          },
+          {
+            "time": 26,
+            "xy": [
+              510,
+              780
+            ]
+          },
+          {
+            "time": 28,
+            "xy": [
+              510,
+              465
+            ]
+          },
+          {
+            "time": 29,
+            "xy": [
+              510,
+              465
+            ]
+          },
+          {
+            "time": 31,
+            "xy": [
+              510,
+              640
+            ]
+          },
+          {
+            "time": 34,
+            "xy": [
+              510,
+              640
+            ]
+          }
+        ],
+        "shapes": []
+      }
+    ],
+    "flat_path": [
+      [
+        510,
+        640
+      ],
+      [
+        1380,
+        640
+      ],
+      [
+        1380,
+        680
+      ],
+      [
+        510,
+        680
+      ],
+      [
+        510,
+        640
+      ]
+    ],
+    "path": [
+      [
+        510,
+        465
+      ],
+      [
+        1380,
+        465
+      ],
+      [
+        1380,
+        780
+      ],
+      [
+        510,
+        780
+      ],
+      [
+        510,
+        465
+      ]
+    ],
+    "line_width": 5,
+    "surface": {
+      "cycle_seconds": 3,
+      "strength": 0,
+      "regions": [],
+      "ripples": []
+    },
+    "token": {
+      "object": "exercise",
+      "size": [
+        460,
+        186
+      ],
+      "states": [
+        {
+          "time": 0,
+          "id": "attempt",
+          "color": "muted"
+        },
+        {
+          "time": 12,
+          "id": "feedback",
+          "color": "accent"
+        },
+        {
+          "time": 18,
+          "id": "revision",
+          "color": "flow"
+        },
+        {
+          "time": 23,
+          "id": "retest",
+          "color": "ink"
+        }
+      ]
+    }
+  },
+  "timeline": {
+    "duration": 34,
+    "plate_in": [
+      4,
+      7
+    ],
+    "plate_out": [
+      29,
+      31
+    ],
+    "morph_in": [
+      4,
+      7
+    ],
+    "morph_out": [
+      29,
+      31
+    ],
+    "line_out": [
+      6,
+      7
+    ],
+    "line_in": [
+      28,
+      29
+    ],
+    "camera": [
+      {
+        "time": 0,
+        "view": [
+          1,
+          960,
+          540
+        ]
+      },
+      {
+        "time": 34,
+        "view": [
+          1,
+          960,
+          540
+        ]
+      }
+    ]
+  },
+  "texts": [
+    {
+      "id": "eyebrow",
+      "text": "学习反馈循环  /  01",
+      "at": [
+        0,
+        34
+      ],
+      "size": 24,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0,
+        0
+      ],
+      "xy": [
+        124,
+        72
+      ]
+    },
+    {
+      "id": "opening-1",
+      "text": "做得更多，",
+      "at": [
+        0,
+        4.4
+      ],
+      "size": 88,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0,
+        0.45
+      ],
+      "xy": [
+        120,
+        158
+      ]
+    },
+    {
+      "id": "opening-2",
+      "text": "就会做对吗？",
+      "at": [
+        0,
+        4.4
+      ],
+      "size": 88,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0,
+        0.45
+      ],
+      "xy": [
+        120,
+        270
+      ]
+    },
+    {
+      "id": "title-0",
+      "text": "先让错误可见",
+      "at": [
+        7,
+        11.5
+      ],
+      "size": 74,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        120,
+        148
+      ]
+    },
+    {
+      "id": "sub-0",
+      "text": "一次作答，留下可以核对的痕迹。",
+      "at": [
+        7,
+        11.5
+      ],
+      "size": 31,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        124,
+        252
+      ]
+    },
+    {
+      "id": "title-1",
+      "text": "反馈，给出修正的入口",
+      "at": [
+        12,
+        16.5
+      ],
+      "size": 74,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        120,
+        148
+      ]
+    },
+    {
+      "id": "sub-1",
+      "text": "指出待核对的答案，再给出可执行的提示。",
+      "at": [
+        12,
+        16.5
+      ],
+      "size": 31,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        124,
+        252
+      ]
+    },
+    {
+      "id": "title-2",
+      "text": "把提示变成一次修改",
+      "at": [
+        18,
+        21.7
+      ],
+      "size": 74,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        120,
+        148
+      ]
+    },
+    {
+      "id": "sub-2",
+      "text": "把 7 组拆成 5 组和 2 组，重新计算。",
+      "at": [
+        18,
+        21.7
+      ],
+      "size": 31,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        124,
+        252
+      ]
+    },
+    {
+      "id": "title-3",
+      "text": "再试一次，检验修正",
+      "at": [
+        23,
+        28.7
+      ],
+      "size": 74,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        120,
+        148
+      ]
+    },
+    {
+      "id": "sub-3",
+      "text": "回到原题：这次答案与分组计算一致。",
+      "at": [
+        23,
+        28.7
+      ],
+      "size": 31,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        124,
+        252
+      ]
+    },
+    {
+      "id": "closing-1",
+      "text": "让反馈，",
+      "at": [
+        30,
+        34
+      ],
+      "size": 88,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.4,
+        0
+      ],
+      "xy": [
+        120,
+        158
+      ]
+    },
+    {
+      "id": "closing-2",
+      "text": "回到下一次尝试。",
+      "at": [
+        30,
+        34
+      ],
+      "size": 88,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.4,
+        0
+      ],
+      "xy": [
+        120,
+        270
+      ]
+    },
+    {
+      "id": "station-label-0",
+      "text": "01  尝试",
+      "at": [
+        6.8,
+        29.3
+      ],
+      "size": 29,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        265,
+        303
+      ]
+    },
+    {
+      "id": "station-label-1",
+      "text": "02  反馈",
+      "at": [
+        6.8,
+        29.3
+      ],
+      "size": 29,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        1135,
+        303
+      ]
+    },
+    {
+      "id": "station-label-2",
+      "text": "03  修正",
+      "at": [
+        6.8,
+        29.3
+      ],
+      "size": 29,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        1135,
+        908
+      ]
+    },
+    {
+      "id": "station-label-3",
+      "text": "04  再试",
+      "at": [
+        6.8,
+        29.3
+      ],
+      "size": 29,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        265,
+        908
+      ]
+    },
+    {
+      "id": "card-id",
+      "text": "练习卡 01",
+      "at": [
+        0,
+        34
+      ],
+      "size": 21,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0,
+        0
+      ],
+      "object": "exercise",
+      "offset": [
+        -183,
+        -65
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-main-0",
+      "text": "8 × 7 = 54",
+      "at": [
+        0,
+        11.7
+      ],
+      "size": 46,
+      "font": "body",
+      "color": "ink",
+      "fade": [
+        0,
+        0.2
+      ],
+      "object": "exercise",
+      "offset": [
+        -183,
+        -23
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-detail-0",
+      "text": "初次作答 · 待核对",
+      "at": [
+        0,
+        11.7
+      ],
+      "size": 24,
+      "font": "body",
+      "color": "ink",
+      "fade": [
+        0,
+        0.2
+      ],
+      "object": "exercise",
+      "offset": [
+        -183,
+        43
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-main-1",
+      "text": "8 × 7 = 54",
+      "at": [
+        12,
+        17.5
+      ],
+      "size": 46,
+      "font": "body",
+      "color": "accent",
+      "fade": [
+        0.2,
+        0.2
+      ],
+      "object": "exercise",
+      "offset": [
+        -183,
+        -23
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-detail-1",
+      "text": "待修正：拆成 5 组 + 2 组",
+      "at": [
+        12,
+        17.5
+      ],
+      "size": 24,
+      "font": "body",
+      "color": "accent",
+      "fade": [
+        0.2,
+        0.2
+      ],
+      "object": "exercise",
+      "offset": [
+        -183,
+        43
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-main-2",
+      "text": "8 × 5 + 8 × 2",
+      "at": [
+        18,
+        22.5
+      ],
+      "size": 38,
+      "font": "body",
+      "color": "flow",
+      "fade": [
+        0.2,
+        0.2
+      ],
+      "object": "exercise",
+      "offset": [
+        -183,
+        -23
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-detail-2",
+      "text": "40 + 16 = 56",
+      "at": [
+        18,
+        22.5
+      ],
+      "size": 24,
+      "font": "body",
+      "color": "flow",
+      "fade": [
+        0.2,
+        0.2
+      ],
+      "object": "exercise",
+      "offset": [
+        -183,
+        43
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-main-3",
+      "text": "8 × 7 = 56",
+      "at": [
+        23,
+        34
+      ],
+      "size": 46,
+      "font": "body",
+      "color": "ink",
+      "fade": [
+        0.2,
+        0
+      ],
+      "object": "exercise",
+      "offset": [
+        -183,
+        -23
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-detail-3",
+      "text": "重新作答 · 与分组计算一致",
+      "at": [
+        23,
+        34
+      ],
+      "size": 24,
+      "font": "body",
+      "color": "ink",
+      "fade": [
+        0.2,
+        0
+      ],
+      "object": "exercise",
+      "offset": [
+        -183,
+        43
+      ],
+      "leader": false
+    },
+    {
+      "id": "opening-note",
+      "text": "同一道题，先保留初次作答。",
+      "at": [
+        0,
+        4
+      ],
+      "size": 32,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0,
+        0.35
+      ],
+      "xy": [
+        1100,
+        570
+      ]
+    },
+    {
+      "id": "closing-note-1",
+      "text": "54 → 56",
+      "at": [
+        31,
+        34
+      ],
+      "size": 62,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.3,
+        0
+      ],
+      "xy": [
+        1100,
+        550
+      ]
+    },
+    {
+      "id": "closing-note-2",
+      "text": "被带回来的，是一次修正。",
+      "at": [
+        31,
+        34
+      ],
+      "size": 30,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.3,
+        0
+      ],
+      "xy": [
+        1104,
+        645
+      ]
+    },
+    {
+      "id": "disclosure",
+      "text": "算术过程示意 · 不代表学习效果实验",
+      "at": [
+        0,
+        34
+      ],
+      "size": 23,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0,
+        0
+      ],
+      "xy": [
+        124,
+        1000
+      ]
+    }
+  ],
+  "audio": {
+    "mode": "none"
+  },
+  "qa": {
+    "safe_margin": 45,
+    "sample_times": [
+      1.5,
+      5.5,
+      8.5,
+      11,
+      14,
+      17,
+      19.5,
+      22,
+      24.5,
+      27,
+      28.5,
+      32
+    ]
+  }
+}

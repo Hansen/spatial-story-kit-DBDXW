@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "name": "学习反馈循环 · v0.1 直接迁移试验",
+  "output": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "crf": 18
+  },
+  "palette": {
+    "ink": "#173748",
+    "flow": "#309eba",
+    "accent": "#cf8c2b",
+    "paper": "#fafaf8",
+    "muted": "#636e75",
+    "tank": "#cddbdc",
+    "water": "#55b8c9",
+    "shadow": "#a8b7bb"
+  },
+  "fonts": {
+    "title": {
+      "file": "../assets/fonts/SourceHanSansSC-Light.otf",
+      "index": 0
+    },
+    "body": {
+      "file": "../assets/fonts/SourceHanSansSC-Regular.otf",
+      "index": 0
+    }
+  },
+  "scene": {
+    "plate": null,
+    "objects": [
+      {
+        "id": "attempt",
+        "name": "attempt",
+        "anchor": [
+          510,
+          465
+        ],
+        "shapes": [
+          {
+            "type": "rectangle",
+            "box": [
+              350,
+              405,
+              670,
+              525
+            ],
+            "radius": 12,
+            "fill": "tank"
+          }
+        ]
+      },
+      {
+        "id": "feedback",
+        "name": "feedback",
+        "anchor": [
+          1380,
+          465
+        ],
+        "shapes": [
+          {
+            "type": "rectangle",
+            "box": [
+              1220,
+              405,
+              1540,
+              525
+            ],
+            "radius": 12,
+            "fill": "tank"
+          }
+        ]
+      },
+      {
+        "id": "revise",
+        "name": "revise",
+        "anchor": [
+          1380,
+          780
+        ],
+        "shapes": [
+          {
+            "type": "rectangle",
+            "box": [
+              1220,
+              720,
+              1540,
+              840
+            ],
+            "radius": 12,
+            "fill": "tank"
+          }
+        ]
+      },
+      {
+        "id": "retry",
+        "name": "retry",
+        "anchor": [
+          510,
+          780
+        ],
+        "shapes": [
+          {
+            "type": "rectangle",
+            "box": [
+              350,
+              720,
+              670,
+              840
+            ],
+            "radius": 12,
+            "fill": "tank"
+          }
+        ]
+      }
+    ],
+    "path": [
+      [
+        510,
+        465
+      ],
+      [
+        800,
+        465
+      ],
+      [
+        1090,
+        465
+      ],
+      [
+        1380,
+        465
+      ],
+      [
+        1380,
+        620
+      ],
+      [
+        1380,
+        780
+      ],
+      [
+        1090,
+        780
+      ],
+      [
+        800,
+        780
+      ],
+      [
+        510,
+        780
+      ],
+      [
+        510,
+        620
+      ],
+      [
+        510,
+        465
+      ]
+    ],
+    "flat_path": [
+      [
+        210,
+        720
+      ],
+      [
+        350,
+        720
+      ],
+      [
+        490,
+        720
+      ],
+      [
+        630,
+        720
+      ],
+      [
+        770,
+        720
+      ],
+      [
+        910,
+        720
+      ],
+      [
+        1050,
+        720
+      ],
+      [
+        1190,
+        720
+      ],
+      [
+        1330,
+        720
+      ],
+      [
+        1470,
+        720
+      ],
+      [
+        1650,
+        720
+      ]
+    ],
+    "bottleneck_index": 6,
+    "line_width": 14,
+    "surface": {
+      "regions": [],
+      "cyan_only": true,
+      "strength": 0,
+      "cycle_seconds": 3,
+      "ripples": [
+        {
+          "center": [
+            1435.41,
+            869.97
+          ],
+          "radius": 72
+        }
+      ]
+    }
+  },
+  "timeline": {
+    "duration": 30,
+    "plate_in": [
+      5.2,
+      7.6
+    ],
+    "plate_out": [
+      23.5,
+      26
+    ],
+    "morph_in": [
+      4,
+      6.5
+    ],
+    "morph_out": [
+      23.5,
+      26
+    ],
+    "line_out": [
+      6.4,
+      7.8
+    ],
+    "line_in": [
+      23,
+      24
+    ],
+    "camera": [
+      {
+        "time": 0,
+        "view": [
+          1,
+          960,
+          540
+        ]
+      },
+      {
+        "time": 30,
+        "view": [
+          1,
+          960,
+          540
+        ]
+      }
+    ]
+  },
+  "texts": [
+    {
+      "id": "open",
+      "text": "做得更多，就会做对吗？",
+      "xy": [
+        140,
+        180
+      ],
+      "at": [
+        0,
+        4.4
+      ],
+      "size": 82,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "id": "middle",
+      "text": "尝试 → 反馈 → 修正 → 再试",
+      "xy": [
+        140,
+        180
+      ],
+      "at": [
+        7.6,
+        24
+      ],
+      "size": 66,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "id": "a",
+      "text": "8 × 7 = 54",
+      "xy": [
+        380,
+        435
+      ],
+      "at": [
+        7.6,
+        24
+      ],
+      "size": 36,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "id": "b",
+      "text": "定位错误",
+      "xy": [
+        1270,
+        435
+      ],
+      "at": [
+        7.6,
+        24
+      ],
+      "size": 36,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "id": "c",
+      "text": "拆分再算",
+      "xy": [
+        1270,
+        750
+      ],
+      "at": [
+        7.6,
+        24
+      ],
+      "size": 36,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "id": "d",
+      "text": "8 × 7 = 56",
+      "xy": [
+        380,
+        750
+      ],
+      "at": [
+        7.6,
+        24
+      ],
+      "size": 36,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "id": "end",
+      "text": "让反馈进入下一次尝试",
+      "xy": [
+        140,
+        180
+      ],
+      "at": [
+        26,
+        30
+      ],
+      "size": 78,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.3,
+        0.3
+      ]
+    }
+  ],
+  "audio": {
+    "mode": "none"
+  },
+  "qa": {
+    "safe_margin": 45,
+    "sample_times": [
+      2,
+      6,
+      10,
+      15,
+      20,
+      28
+    ]
+  }
+}

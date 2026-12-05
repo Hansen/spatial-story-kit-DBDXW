@@ -1,0 +1,34 @@
+小屋有画 DBDXW — Noncommercial / 仅限非商用
+
+Copyright (c) 2026 张怀森（大冰的小屋） and contributing rights holders.
+Licenses apply only to rights each contributor is entitled to license.
+
+1. Software, scripts, tests, runtime configuration, build/CI files and
+   machine-readable project metadata: PolyForm Noncommercial License 1.0.0.
+   Full unmodified text: licenses/PolyForm-Noncommercial-1.0.0.md
+   https://polyformproject.org/licenses/noncommercial/1.0.0
+
+Required Notice: Copyright (c) 2026 张怀森（大冰的小屋） and contributing rights holders — 小屋有画 DBDXW.
+Required Notice: Methodological support: 大冰 (https://github.com/dabingfy-dot); acknowledgments and contribution scope: CREDITS.md and CREDITS.en.md.
+
+2. Project-owned documentation, HTML gallery pages, original images,
+   audio, videos and the authored venue-list compilation (xiaowu-stores.json):
+   Creative Commons Attribution-NonCommercial 4.0 International.
+   Full unmodified text: licenses/CC-BY-NC-4.0.txt
+   https://creativecommons.org/licenses/by-nc/4.0/
+   Attribution: 小屋有画 DBDXW — 张怀森（大冰的小屋）;
+   methodological support: 大冰. Retain source and acknowledgments,
+   link the license and indicate modifications as required by CC BY-NC 4.0.
+
+3. Source Han Sans font files retain SIL OFL 1.1:
+   assets/fonts/SourceHanSans-LICENSE.txt. Third-party dependencies and
+   license texts retain their own terms. No third-party rights are relicensed.
+
+These are licenses for different parts, not an option to choose between them.
+Public source access does not grant general commercial-use rights.
+The unmodified license texts govern, including their permitted purposes,
+exceptions and limitations. This project is source-available, not OSI open source.
+
+中文范围说明见 LICENSING.md；English scope guide: LICENSING.en.md.
+代码和配置采用 PolyForm Noncommercial 1.0.0；原创文档及媒体采用
+CC BY-NC 4.0；思源黑体保留 OFL 1.1。具体权利与条件以许可原文为准。

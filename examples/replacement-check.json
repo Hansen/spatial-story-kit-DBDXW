@@ -1,0 +1,884 @@
+{
+  "schema_version": 1,
+  "name": "城市用水 · 四项替换验证",
+  "output": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "crf": 18
+  },
+  "palette": {
+    "ink": "#173748",
+    "flow": "#309eba",
+    "accent": "#cf8c2b",
+    "paper": "#fafaf8",
+    "muted": "#636e75",
+    "tank": "#cddbdc",
+    "water": "#55b8c9",
+    "shadow": "#a8b7bb"
+  },
+  "fonts": {
+    "title": {
+      "file": "../assets/fonts/SourceHanSansSC-Regular.otf",
+      "index": 0
+    },
+    "body": {
+      "file": "../assets/fonts/SourceHanSansSC-Light.otf",
+      "index": 0
+    }
+  },
+  "scene": {
+    "plate": null,
+    "objects": [
+      {
+        "id": "source",
+        "name": "替换对象：方形储水箱",
+        "anchor": [
+          1200,
+          210
+        ],
+        "shapes": [
+          {
+            "type": "polygon",
+            "points": [
+              [
+                760,
+                240
+              ],
+              [
+                1190,
+                240
+              ],
+              [
+                1190,
+                390
+              ],
+              [
+                760,
+                390
+              ]
+            ],
+            "fill": "tank"
+          },
+          {
+            "type": "polygon",
+            "points": [
+              [
+                760,
+                240
+              ],
+              [
+                870,
+                160
+              ],
+              [
+                1300,
+                160
+              ],
+              [
+                1190,
+                240
+              ]
+            ],
+            "fill": "shadow"
+          },
+          {
+            "type": "polygon",
+            "points": [
+              [
+                1190,
+                240
+              ],
+              [
+                1300,
+                160
+              ],
+              [
+                1300,
+                310
+              ],
+              [
+                1190,
+                390
+              ]
+            ],
+            "fill": "shadow"
+          },
+          {
+            "type": "polygon",
+            "points": [
+              [
+                790,
+                236
+              ],
+              [
+                875,
+                178
+              ],
+              [
+                1264,
+                178
+              ],
+              [
+                1178,
+                236
+              ]
+            ],
+            "fill": "water"
+          },
+          {
+            "type": "polygon",
+            "points": [
+              [
+                960,
+                360
+              ],
+              [
+                995,
+                345
+              ],
+              [
+                1130,
+                520
+              ],
+              [
+                1110,
+                535
+              ]
+            ],
+            "fill": "flow"
+          },
+          {
+            "type": "polygon",
+            "points": [
+              [
+                1110,
+                535
+              ],
+              [
+                1130,
+                520
+              ],
+              [
+                1420,
+                845
+              ],
+              [
+                1395,
+                857
+              ]
+            ],
+            "fill": "flow"
+          }
+        ]
+      },
+      {
+        "id": "bottleneck",
+        "name": "替换对象：琥珀闸门",
+        "anchor": [
+          1120,
+          520
+        ],
+        "shapes": [
+          {
+            "type": "polygon",
+            "points": [
+              [
+                1080,
+                490
+              ],
+              [
+                1145,
+                490
+              ],
+              [
+                1158,
+                555
+              ],
+              [
+                1093,
+                555
+              ]
+            ],
+            "fill": "accent"
+          },
+          {
+            "type": "polygon",
+            "points": [
+              [
+                1095,
+                500
+              ],
+              [
+                1120,
+                500
+              ],
+              [
+                1132,
+                545
+              ],
+              [
+                1107,
+                545
+              ]
+            ],
+            "fill": "paper"
+          }
+        ]
+      },
+      {
+        "id": "destination",
+        "name": "替换对象：矩形接收池",
+        "anchor": [
+          1490,
+          843
+        ],
+        "shapes": [
+          {
+            "type": "polygon",
+            "points": [
+              [
+                1300,
+                870
+              ],
+              [
+                1490,
+                870
+              ],
+              [
+                1490,
+                950
+              ],
+              [
+                1300,
+                950
+              ]
+            ],
+            "fill": "tank"
+          },
+          {
+            "type": "polygon",
+            "points": [
+              [
+                1300,
+                870
+              ],
+              [
+                1405,
+                795
+              ],
+              [
+                1595,
+                795
+              ],
+              [
+                1490,
+                870
+              ]
+            ],
+            "fill": "shadow"
+          },
+          {
+            "type": "polygon",
+            "points": [
+              [
+                1490,
+                870
+              ],
+              [
+                1595,
+                795
+              ],
+              [
+                1595,
+                875
+              ],
+              [
+                1490,
+                950
+              ]
+            ],
+            "fill": "shadow"
+          },
+          {
+            "type": "polygon",
+            "points": [
+              [
+                1360,
+                863
+              ],
+              [
+                1415,
+                829
+              ],
+              [
+                1525,
+                829
+              ],
+              [
+                1470,
+                863
+              ]
+            ],
+            "fill": "water"
+          }
+        ]
+      }
+    ],
+    "path": [
+      [
+        1000,
+        230
+      ],
+      [
+        1000,
+        280
+      ],
+      [
+        990,
+        335
+      ],
+      [
+        1010,
+        375
+      ],
+      [
+        1050,
+        425
+      ],
+      [
+        1090,
+        475
+      ],
+      [
+        1120,
+        520
+      ],
+      [
+        1190,
+        600
+      ],
+      [
+        1270,
+        690
+      ],
+      [
+        1350,
+        780
+      ],
+      [
+        1430,
+        840
+      ]
+    ],
+    "flat_path": [
+      [
+        210,
+        720
+      ],
+      [
+        350,
+        720
+      ],
+      [
+        490,
+        720
+      ],
+      [
+        630,
+        720
+      ],
+      [
+        770,
+        720
+      ],
+      [
+        910,
+        720
+      ],
+      [
+        1050,
+        720
+      ],
+      [
+        1190,
+        720
+      ],
+      [
+        1330,
+        720
+      ],
+      [
+        1470,
+        720
+      ],
+      [
+        1650,
+        720
+      ]
+    ],
+    "bottleneck_index": 6,
+    "line_width": 14,
+    "surface": {
+      "regions": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              790,
+              236
+            ],
+            [
+              875,
+              178
+            ],
+            [
+              1264,
+              178
+            ],
+            [
+              1178,
+              236
+            ]
+          ],
+          "fill": "water"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              1360,
+              863
+            ],
+            [
+              1415,
+              829
+            ],
+            [
+              1525,
+              829
+            ],
+            [
+              1470,
+              863
+            ]
+          ],
+          "fill": "water"
+        }
+      ],
+      "cyan_only": true,
+      "strength": 0.78,
+      "cycle_seconds": 3,
+      "ripples": [
+        {
+          "center": [
+            1440,
+            850
+          ],
+          "radius": 50
+        }
+      ]
+    }
+  },
+  "timeline": {
+    "duration": 24,
+    "plate_in": [
+      4.16,
+      6.08
+    ],
+    "plate_out": [
+      18.8,
+      20.8
+    ],
+    "morph_in": [
+      3.2,
+      5.2
+    ],
+    "morph_out": [
+      18.8,
+      20.8
+    ],
+    "line_out": [
+      5.12,
+      6.24
+    ],
+    "line_in": [
+      18.4,
+      19.2
+    ],
+    "camera": [
+      {
+        "time": 0.0,
+        "view": [
+          1,
+          960,
+          540
+        ]
+      },
+      {
+        "time": 6.4,
+        "view": [
+          1,
+          960,
+          540
+        ]
+      },
+      {
+        "time": 12.0,
+        "view": [
+          1.2,
+          1045,
+          540
+        ]
+      },
+      {
+        "time": 16.8,
+        "view": [
+          1.48,
+          1240,
+          705
+        ]
+      },
+      {
+        "time": 18.4,
+        "view": [
+          1.48,
+          1240,
+          705
+        ]
+      },
+      {
+        "time": 20.16,
+        "view": [
+          1,
+          960,
+          540
+        ]
+      },
+      {
+        "time": 24.0,
+        "view": [
+          1,
+          960,
+          540
+        ]
+      }
+    ]
+  },
+  "texts": [
+    {
+      "id": "opening-title",
+      "text": "水箱够大，末端就够用？",
+      "size": 78,
+      "font": "body",
+      "color": "ink",
+      "at": [
+        0.0,
+        3.52
+      ],
+      "fade": [
+        0.0,
+        0.56
+      ],
+      "xy": [
+        150,
+        180
+      ]
+    },
+    {
+      "id": "spatial-title-1",
+      "text": "储水充足，",
+      "size": 93.5,
+      "font": "title",
+      "color": "ink",
+      "at": [
+        6.08,
+        9.44
+      ],
+      "fade": [
+        0.56,
+        0.56
+      ],
+      "xy": [
+        86,
+        141
+      ]
+    },
+    {
+      "id": "spatial-title-2",
+      "text": "输配仍然受限",
+      "size": 93.5,
+      "font": "title",
+      "color": "ink",
+      "at": [
+        6.08,
+        9.44
+      ],
+      "fade": [
+        0.56,
+        0.56
+      ],
+      "xy": [
+        86,
+        250
+      ]
+    },
+    {
+      "id": "source-label",
+      "text": "方形储水箱",
+      "size": 30,
+      "font": "body",
+      "color": "ink",
+      "at": [
+        6.56,
+        11.92
+      ],
+      "fade": [
+        0.48,
+        0.48
+      ],
+      "object": "source",
+      "offset": [
+        220,
+        -80
+      ],
+      "clamp": true
+    },
+    {
+      "id": "bottleneck-label",
+      "text": "窄闸门",
+      "size": 30,
+      "font": "body",
+      "color": "ink",
+      "at": [
+        8.32,
+        13.92
+      ],
+      "fade": [
+        0.48,
+        0.48
+      ],
+      "object": "bottleneck",
+      "offset": [
+        132,
+        -104
+      ],
+      "clamp": true
+    },
+    {
+      "id": "destination-label",
+      "text": "接收池",
+      "size": 30,
+      "font": "body",
+      "color": "ink",
+      "at": [
+        13.36,
+        18.8
+      ],
+      "fade": [
+        0.48,
+        0.48
+      ],
+      "object": "destination",
+      "offset": [
+        65,
+        -142
+      ],
+      "clamp": true
+    },
+    {
+      "id": "closing-title-1",
+      "text": "增加储水，",
+      "size": 82,
+      "font": "body",
+      "color": "ink",
+      "at": [
+        20.8,
+        24.0
+      ],
+      "fade": [
+        0.48,
+        0.0
+      ],
+      "xy": [
+        150,
+        185
+      ]
+    },
+    {
+      "id": "closing-title-2",
+      "text": "也要疏通输配",
+      "size": 82,
+      "font": "body",
+      "color": "ink",
+      "at": [
+        20.8,
+        24.0
+      ],
+      "fade": [
+        0.48,
+        0.0
+      ],
+      "xy": [
+        150,
+        301
+      ]
+    },
+    {
+      "id": "disclosure",
+      "text": "模板替换测试 · 概念示意",
+      "size": 25,
+      "font": "body",
+      "color": "muted",
+      "at": [
+        0.0,
+        24.0
+      ],
+      "fade": [
+        0.0,
+        0.0
+      ],
+      "backing": true,
+      "xy": [
+        86,
+        1000
+      ]
+    },
+    {
+      "id": "opening-source",
+      "text": "上游",
+      "size": 28,
+      "font": "body",
+      "color": "muted",
+      "at": [
+        0.0,
+        3.52
+      ],
+      "fade": [
+        0.0,
+        0.56
+      ],
+      "xy": [
+        210,
+        775
+      ]
+    },
+    {
+      "id": "closing-source",
+      "text": "上游",
+      "size": 28,
+      "font": "body",
+      "color": "muted",
+      "at": [
+        20.8,
+        24.0
+      ],
+      "fade": [
+        0.48,
+        0.0
+      ],
+      "xy": [
+        210,
+        775
+      ]
+    },
+    {
+      "id": "opening-bottleneck",
+      "text": "输配",
+      "size": 28,
+      "font": "body",
+      "color": "muted",
+      "at": [
+        0.0,
+        3.52
+      ],
+      "fade": [
+        0.0,
+        0.56
+      ],
+      "xy": [
+        1005,
+        775
+      ]
+    },
+    {
+      "id": "closing-bottleneck",
+      "text": "输配",
+      "size": 28,
+      "font": "body",
+      "color": "muted",
+      "at": [
+        20.8,
+        24.0
+      ],
+      "fade": [
+        0.48,
+        0.0
+      ],
+      "xy": [
+        1005,
+        775
+      ]
+    },
+    {
+      "id": "opening-destination",
+      "text": "末端",
+      "size": 28,
+      "font": "body",
+      "color": "muted",
+      "at": [
+        0.0,
+        3.52
+      ],
+      "fade": [
+        0.0,
+        0.56
+      ],
+      "xy": [
+        1590,
+        775
+      ]
+    },
+    {
+      "id": "closing-destination",
+      "text": "末端",
+      "size": 28,
+      "font": "body",
+      "color": "muted",
+      "at": [
+        20.8,
+        24.0
+      ],
+      "fade": [
+        0.48,
+        0.0
+      ],
+      "xy": [
+        1590,
+        775
+      ]
+    }
+  ],
+  "audio": {
+    "mode": "file",
+    "file": "../assets/water-ambience.m4a",
+    "volume": 1,
+    "fade_in": 0.3,
+    "fade_out": 0.5
+  },
+  "qa": {
+    "safe_margin": 45,
+    "sample_times": [
+      0.8,
+      3.6,
+      4.8,
+      6.8,
+      9.6,
+      12.8,
+      15.2,
+      17.6,
+      19.2,
+      22.4
+    ]
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "recorded_on": "2026-12-05",
+  "assets": [
+    {
+      "file": "assets/city-water.png",
+      "bytes": 2030660,
+      "sha256": "73091266f48f431d8ddb766ee9877e1eb9a099c889a361938c28dfa4d3a03cef",
+      "origin": "Project-generated city plate",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "assets/fonts/SourceHanSansSC-Light.otf",
+      "bytes": 16460112,
+      "sha256": "b6dfc945aae0daf9b15019f59c2f7b18d17da3b92f00c3ec32fb5f0333696d9c",
+      "origin": "Adobe Source Han Sans 2.005, unchanged",
+      "license": "OFL-1.1"
+    },
+    {
+      "file": "assets/fonts/SourceHanSansSC-Regular.otf",
+      "bytes": 16529832,
+      "sha256": "f1d8611151880c6c336aabeac4640ef434fa13cbfbf1ffe82d0a71b2a5637256",
+      "origin": "Adobe Source Han Sans 2.005, unchanged",
+      "license": "OFL-1.1"
+    },
+    {
+      "file": "assets/water-ambience.m4a",
+      "bytes": 602699,
+      "sha256": "23f10f22f32dcebcbb560c5121cc23fdb0de20910120a84d2ccba0104a9485d4",
+      "origin": "Project NumPy synthesized water audio",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/decoded-contact.jpg",
+      "bytes": 167134,
+      "sha256": "4063e4d2c898819cc480f127d60221267a481e5ec68434481aa8b208452ac1ad",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/decoded-frames/frame-00.png",
+      "bytes": 163791,
+      "sha256": "da9f94d6b9ac0e26fc28bca9a7f2e57dd7cced03c271c172dde257842eb79878",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/decoded-frames/frame-01.png",
+      "bytes": 90981,
+      "sha256": "1fba84ad7ba7a4a761ea691a4e85497427f6b975069a01bee7d2bbcdb3b53aba",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/decoded-frames/frame-02.png",
+      "bytes": 192812,
+      "sha256": "717a5c558aa52f579c6e7c8a009f20aa54bb24ffddc1b48fb49886aa26516d63",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/decoded-frames/frame-03.png",
+      "bytes": 177770,
+      "sha256": "d2a50757c0dc6556e5c907a99d5814fa35d023d03f64b6d95f602c87ff282401",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/decoded-frames/frame-04.png",
+      "bytes": 200745,
+      "sha256": "381c593e6ee91ba5fe6aff29844715d341444fa68f4dca8f949f8c0a80335be6",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/decoded-frames/frame-05.png",
+      "bytes": 125317,
+      "sha256": "785a2fdab27966d4e73934ecd6f37679cf3f441979888ea1a76e099b4554a5cc",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/decoded-frames/frame-06.png",
+      "bytes": 164021,
+      "sha256": "6d7790450cb0cbf9e86d7e82be23d38d1c5e9b203ff712f316bf7baf156733a8",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/decoded-frames/frame-07.png",
+      "bytes": 117395,
+      "sha256": "e13db1dbe9305fe9363aaea09e7e0fd429fbf9f6ba7fe346d9889483d95115c5",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/decoded-frames/frame-08.png",
+      "bytes": 199174,
+      "sha256": "312430334bb6fe486433a900eff0335ebb4180adc8f122b55af7775c1ef0a844",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/decoded-frames/frame-09.png",
+      "bytes": 187873,
+      "sha256": "cd88ac4a1ccc4715f630eafe9896483d486ddc0c4a81a7ead00d76babf8cae84",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/decoded-frames/frame-10.png",
+      "bytes": 186574,
+      "sha256": "99d5847dcec6ecc5e60ca54a6e99e10e5427b948a44d5389555fbb542ae9b866",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/decoded-frames/frame-11.png",
+      "bytes": 182127,
+      "sha256": "fe74f88b5e43be43477527bf6b858cbdb0e5ce029fc7a2ef84ccdd8a053ca46b",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/cart-shipping/video.mp4",
+      "bytes": 834593,
+      "sha256": "d98e2795ded5499f4e39d0baf56f9406135b3cf8de658df8b43acce1ef02c47b",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/city-water/decoded-contact.jpg",
+      "bytes": 295223,
+      "sha256": "1303bebae97e40907916730daadf6d3fbc4674c742a84e643c9f91da8fe3f993",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/city-water/decoded-frames/frame-00.png",
+      "bytes": 95944,
+      "sha256": "35d7191847c54390af4123881f269d9d8e1ff8d816d0b52116ee368e42a33f1b",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/city-water/decoded-frames/frame-01.png",
+      "bytes": 42098,
+      "sha256": "aba57762c1aa8d068fbd94e2b941758155da53b6ee057d85e80468685889e3af",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/city-water/decoded-frames/frame-02.png",
+      "bytes": 938484,
+      "sha256": "4f9c584435c0aa117ee446442724dbd3fcb93f8dcc2b6306f6714914e6314e84",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/city-water/decoded-frames/frame-03.png",
+      "bytes": 2234007,
+      "sha256": "9553b60fdc8070caac51d49dcdb9114e959a570f85c3453133a0e0e1a0db4328",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/city-water/decoded-frames/frame-04.png",
+      "bytes": 2282863,
+      "sha256": "3026fc367f5672d540c86ed01e7c4c46dafa6df3b27da1d42f17b80139ad1944",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/city-water/decoded-frames/frame-05.png",
+      "bytes": 2360800,
+      "sha256": "671e58775df9dec63e031666cb29e8a2ad629a98497097ff6a5bf1c3bf8a06ac",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/city-water/decoded-frames/frame-06.png",
+      "bytes": 2440568,
+      "sha256": "b762e15070abe951f14b868fd4cfe7d43f5dba12bc33320dc4e82f8550d91ee3",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/city-water/decoded-frames/frame-07.png",
+      "bytes": 2438008,
+      "sha256": "73570209dc22252528f706e37dc632f9303825d8641b7fac56e0410aa3878aa8",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/city-water/decoded-frames/frame-08.png",
+      "bytes": 2254906,
+      "sha256": "f3fd914d2e17bb468068bc08fdd33cffc1c71f1012b85377635e469f11a279c0",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/city-water/decoded-frames/frame-09.png",
+      "bytes": 115313,
+      "sha256": "74f1708815cf1100a0bb142f105efb88007936899bf3b9e45efc5c89671cc64f",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/city-water/video.mp4",
+      "bytes": 12099314,
+      "sha256": "249517d5b22d118df843c9c88e4525e7a06c372864290fe3852f3d92cba0059f",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/decoded-contact.jpg",
+      "bytes": 147090,
+      "sha256": "65b49bd998c03ba4a5f39d6d6578442d6a4862072e4ddd8a198024cac64be07a",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/decoded-frames/frame-00.png",
+      "bytes": 157246,
+      "sha256": "7eef4e95e62424df4fbf1ce6bccbfa13aa28f248d735d87cf1ab70663ea8809e",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/decoded-frames/frame-01.png",
+      "bytes": 81023,
+      "sha256": "abce3d4c9be0cbe63fd45db9d4a04b4f2a776edc2abff6091d2a1dab3b1c46af",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/decoded-frames/frame-02.png",
+      "bytes": 156713,
+      "sha256": "4bfdd72bff5e9b851381e3ae43a89c61e51fd2b669528a9ca9044f584a51ab92",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/decoded-frames/frame-03.png",
+      "bytes": 146269,
+      "sha256": "7addff64f684ea06c9c9d6af7836b9d0a3f619c4f395438deace911aa42fcba3",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/decoded-frames/frame-04.png",
+      "bytes": 183590,
+      "sha256": "deef58c302a7f2be2733c5094fadf177496e18236cfa2dae5a21fffac209a82e",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/decoded-frames/frame-05.png",
+      "bytes": 106735,
+      "sha256": "fa5ad5ba2d2eb0aac27e4edfc35c5f68b8fc0dbc1f4744621bc6227a086f3532",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/decoded-frames/frame-06.png",
+      "bytes": 176611,
+      "sha256": "e637afb7f4ed3317a65a1ce9f053c5d6bfe2efae6041ee846756c404edf7fb80",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/decoded-frames/frame-07.png",
+      "bytes": 98680,
+      "sha256": "afab371719ae4846edc68817b33712193c9873c92b6e1d89cff3faef48f6ad18",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/decoded-frames/frame-08.png",
+      "bytes": 180485,
+      "sha256": "87d9fdb93aee29f9ec137d3bcedc86e2dd0e66be68ca578b9ee0b6161c0d40d0",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/decoded-frames/frame-09.png",
+      "bytes": 179694,
+      "sha256": "738fb452412db0a550ac6e2b9852671df36d85c9fd93927003422994565e239e",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/decoded-frames/frame-10.png",
+      "bytes": 173640,
+      "sha256": "89ff8714907ea5de9c5323373f56c15f29bbcc3a2015d6a2b90df5bc0ee3d455",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/decoded-frames/frame-11.png",
+      "bytes": 153678,
+      "sha256": "8fa4c9e4699bcb481f4b125fa62af5a06dfe72d9bdca57c6d52fbc643d822e15",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "output/learning-feedback/video.mp4",
+      "bytes": 743858,
+      "sha256": "e4e4868437bda4ba9a48e2b9afa757732c25142f37a45a84711782077ed52fff",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "validation/independent-onboarding/first-delivery/project/evidence/draft-v1/opening-overlap.png",
+      "bytes": 121413,
+      "sha256": "2b2dc3374280cf87374e0b3cd1d93038b7adf8c3aea888ff0c47e87c1916e15f",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "validation/learning-feedback/before/preview/preview-contact.jpg",
+      "bytes": 53666,
+      "sha256": "0a18ee3d3b9f7e927ce8e3ec146fb2775b7cffe043bd1f425b1be72d54df857a",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "validation/learning-feedback/draft-1/empty-card-17.75s.png",
+      "bytes": 58718,
+      "sha256": "710a88053f0a8eef644d68e1ecd4962cdc340d800667cc12cd9dc98de73b6de1",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "validation/learning-feedback/draft-1/preview-contact.jpg",
+      "bytes": 146469,
+      "sha256": "6153f7f135f55f5282e6eca13d6970b550d209cbbefb4ac2bedeeeed554fb356",
+      "origin": "Project render output or original failure evidence; ingredients described in NOTICE.md",
+      "license": "CC-BY-NC-4.0 to extent of project-held rights; see LICENSING.md and NOTICE.md"
+    },
+    {
+      "file": "assets/fonts/SourceHanSans-LICENSE.txt",
+      "bytes": 4463,
+      "sha256": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+      "origin": "Adobe official copyright and OFL text",
+      "license": "OFL-1.1"
+    }
+  ],
+  "scope": "Public files only; original private evidence retained locally. No original-artwork or upgrade-kit files redistributed."
+}
