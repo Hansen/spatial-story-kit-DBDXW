@@ -10,7 +10,7 @@
 
 Initiated by **Zhang Huaisen (Dabing’s Xiaowu / 张怀森（大冰的小屋）)**, this project began with our analysis of *The Last Boring Slide*. With the Style Pack Upgrade Kit and methodological support provided by **Dabing**, we developed a runnable workflow: edit copy, objects, fonts and timing in JSON, then use Python and FFmpeg to produce previews, MP4s and verification reports.
 
-The kit is for creators, educators, design researchers and AI assistants who are comfortable editing configuration files. It brings together design rules, production templates, evidence and maintenance records. Package **v0.2.1**, render engine **v0.2.0**. This first-release candidate is being prepared for review in a private GitHub repository. It has not been publicly released. [Project direction](PROJECT.en.md) · [Acknowledgments](CREDITS.en.md)
+The kit is for creators, educators, design researchers and AI assistants who are comfortable editing configuration files. It brings together design rules, production templates, evidence and maintenance records. Package **v0.2.1**, render engine **v0.2.0**. This is the first public release. [Download v0.2.1](https://github.com/Hansen/spatial-story-kit-DBDXW/releases/tag/v0.2.1). [Project direction](PROJECT.en.md) · [Acknowledgments](CREDITS.en.md)
 
 ## What the first release delivers
 

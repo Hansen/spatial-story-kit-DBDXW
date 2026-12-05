@@ -33,4 +33,4 @@ This page is explanatory. Root LICENSE assigns scope; the unmodified standard li
 - PolyForm: [official version 1.0.0](https://github.com/polyformproject/polyform-licenses/blob/1.0.0/PolyForm-Noncommercial-1.0.0.md).
 - Creative Commons: [official CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/legalcode.en); bundled plain text from the [official Creative Commons repository](https://github.com/creativecommons/creativecommons.org/blob/main/docroot/legalcode/by-nc_4.0.txt).
 
-Prepared on 2026-12-05. This is now a private GitHub review candidate; public release awaits the initiator's approval.
+License terms prepared on 2026-12-05. First public version: v0.2.1 (2026-12-06). [Release and downloads](https://github.com/Hansen/spatial-story-kit-DBDXW/releases/tag/v0.2.1).

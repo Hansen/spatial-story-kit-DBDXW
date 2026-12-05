@@ -33,4 +33,4 @@
 - PolyForm：[官方 1.0.0 文本](https://github.com/polyformproject/polyform-licenses/blob/1.0.0/PolyForm-Noncommercial-1.0.0.md)。
 - Creative Commons：[官方 CC BY-NC 4.0 文本](https://creativecommons.org/licenses/by-nc/4.0/legalcode.en)；随包纯文本来自 [Creative Commons 官方仓库](https://github.com/creativecommons/creativecommons.org/blob/main/docroot/legalcode/by-nc_4.0.txt)。
 
-整理日期：2026-12-05。当前进入 GitHub 私有审核阶段；公开发布须待项目发起者确认。
+许可整理日期：2026-12-05。首个公开版本：v0.2.1（2026-12-06），[版本与下载入口](https://github.com/Hansen/spatial-story-kit-DBDXW/releases/tag/v0.2.1)。

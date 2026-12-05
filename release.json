@@ -1,7 +1,7 @@
 {
   "package_version": "0.2.1",
   "render_engine_version": "0.2.0",
-  "distribution": "private-pr-candidate",
+  "distribution": "public-release",
   "output_directories": [
     "city-water",
     "learning-feedback",
@@ -55,8 +55,10 @@
     "guide_en": "LICENSING.en.md"
   },
   "publication": {
-    "visibility": "private",
-    "review_branch": "codex/first-public-review",
-    "public_release": "awaiting-user-approval"
+    "visibility": "public",
+    "review_pr": "https://github.com/Hansen/spatial-story-kit-DBDXW/pull/1",
+    "tag": "v0.2.1",
+    "release_url": "https://github.com/Hansen/spatial-story-kit-DBDXW/releases/tag/v0.2.1",
+    "release_date": "2026-12-06"
   }
 }
