@@ -1,0 +1,106 @@
+{
+  "version": "0.2.1",
+  "recorded_on": "2026-12-05",
+  "scope": "本包案例证据：作者跨题材自查，加一次新上下文助手独立上手及接收方复核（同宿主）。不代表普通人类新手、跨系统或用户审美验收。",
+  "evidence_root": "validation/learning-feedback/",
+  "final_video": "output/learning-feedback/video.mp4",
+  "rules": [
+    {
+      "id": "D01",
+      "decision": "修改实现",
+      "rule": "先确定关系拓扑，再选空间隐喻；瓶颈与反馈闭环分别实现。",
+      "evidence": "before/preview/preview-contact.jpg；final 8.5–28.5s",
+      "implementation_and_regression": "scene.relation；test_open_loop_is_rejected",
+      "limit": "两个关系实例，不支持任意拓扑自动生成",
+      "independent_onboarding": {
+        "case": "validation/independent-onboarding/CASE.md",
+        "finding": "新助手自行选用 loop；证明已知闭环可换内容，不新增拓扑。"
+      }
+    },
+    {
+      "id": "D02",
+      "decision": "复用并补边界",
+      "rule": "文字独立于底图；卡内文字跟随对象锚点，校验卡片内边界。",
+      "evidence": "draft-1/preview-contact.jpg；final 14s、32s",
+      "implementation_and_regression": "text_layout / preflight；test_card_clipping_and_text_overflow_are_rejected",
+      "limit": "安全区不等于不遮挡；结尾压线必须视觉检查",
+      "independent_onboarding": {
+        "case": "validation/independent-onboarding/CASE.md",
+        "finding": "同类文字压线再次出现，新增前后原尺寸图与操作步骤；保留人工排版检查。"
+      }
+    },
+    {
+      "id": "D03",
+      "decision": "复用并扩展状态",
+      "rule": "同一对象贯穿过渡；反馈必须改变对象的后续内容，而不只是改变位置。",
+      "evidence": "before/preview/preview-contact.jpg；draft-1/content-gap.json；final 8.5/14/19.5/24.5s",
+      "implementation_and_regression": "object_anchor / token_state；test_entire_loop_preflight_and_no_content_gap",
+      "limit": "正文覆盖测试针对本例；不自动判断因果语义",
+      "independent_onboarding": {
+        "case": "validation/independent-onboarding/CASE.md",
+        "finding": "同一 cart-01 从漏费到定位、修正、回归；新题960帧内容连续。"
+      }
+    },
+    {
+      "id": "D04",
+      "decision": "复用结构",
+      "rule": "简洁开头与结尾，中段展开关系；变化强度服从内容。",
+      "evidence": "final 1.5/8.5/32s",
+      "implementation_and_regression": "timeline.plate_in/out / morph_in/out",
+      "limit": "第二题材为克制的平面空间图，未证明原作强三维质感可复制",
+      "independent_onboarding": {
+        "case": "validation/independent-onboarding/CASE.md",
+        "finding": "独立助手保持开头/结尾简洁、中段展开，仍为二维卡片构图。"
+      }
+    },
+    {
+      "id": "D05",
+      "decision": "修改色彩含义",
+      "rule": "颜色跟随语义；本例琥珀表示待修正、青色表示计算过程，并配文字说明。",
+      "evidence": "final 14/19.5/24.5s",
+      "implementation_and_regression": "scene.token.states；test_motion_and_state_at_stations_and_callback",
+      "limit": "未做色觉差异用户测试；不能只靠颜色表达状态",
+      "independent_onboarding": {
+        "case": "validation/independent-onboarding/CASE.md",
+        "finding": "新题独立采用暖纸底、橙色漏项、绿色修正，同时保留文字说明。"
+      }
+    },
+    {
+      "id": "D06",
+      "decision": "限定复用",
+      "rule": "持续对象和投影阴影可复用；三维体积、真实光照与流体仍未实现。",
+      "evidence": "final 5.5/17/27s",
+      "implementation_and_regression": "loop_layer；确定性跳转测试",
+      "limit": "仅平面卡片+阴影，无三维新增证据",
+      "independent_onboarding": {
+        "case": "validation/independent-onboarding/CASE.md",
+        "finding": "没有新增三维证据；托盘窗口与卡片阴影仍为二维实现。"
+      }
+    },
+    {
+      "id": "D07",
+      "decision": "修改适用条件",
+      "rule": "只有量级关系才强制尺度递进；闭环以位置和状态说明过程，不强制放大镜头。",
+      "evidence": "final 8.5–28.5s",
+      "implementation_and_regression": "camera 固定 1 倍；motion 明确驻留/移动",
+      "limit": "本例没有验证大幅运镜和缩放；回归只证明旧配置代表帧一致",
+      "independent_onboarding": {
+        "case": "validation/independent-onboarding/CASE.md",
+        "finding": "助手自行将34秒非均匀调整为40秒，镜头保持固定；无新增尺度验证。"
+      }
+    },
+    {
+      "id": "D08",
+      "decision": "复用并收紧验收",
+      "rule": "回到同一对象/位置时必须可见变化；本例 54 经拆分变为 56。",
+      "evidence": "final 1.5/19.5/28.5/32s",
+      "implementation_and_regression": "test_motion_and_state_at_stations_and_callback",
+      "limit": "只重试原题，不声称验证新题学习迁移或长期效果",
+      "independent_onboarding": {
+        "case": "validation/independent-onboarding/CASE.md",
+        "finding": "同一订单从158元变为170元，结尾保留改变；免邮回归只作虚构示意。"
+      }
+    }
+  ],
+  "independent_case": "validation/independent-onboarding/CASE.md"
+}

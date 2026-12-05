@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checks": {
+    "frame_count": true,
+    "dimensions": true,
+    "fps": true,
+    "duration": true,
+    "audio_presence": true,
+    "audio_duration": true,
+    "full_decode": true
+  },
+  "video_sha256": "249517d5b22d118df843c9c88e4525e7a06c372864290fe3852f3d92cba0059f",
+  "decoded_sample_times": [
+    1,
+    4.5,
+    6,
+    8.5,
+    12,
+    16,
+    19,
+    22,
+    24,
+    28
+  ],
+  "scope": "完整解码、帧数/尺寸/时长/音轨核对，抽样帧供人工审看；不自动判定隐喻成立或听感合格"
+}

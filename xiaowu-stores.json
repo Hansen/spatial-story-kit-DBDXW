@@ -1,0 +1,177 @@
+{
+  "recorded_on": "2026-12-05",
+  "provided_by": "张怀森（大冰的小屋）",
+  "source": "User-supplied store-address poster; original image retained privately.",
+  "source_image_sha256": "76604e81500b4db07ec716367ef8fd99b9107972ece9cac348ef518df6a3b477",
+  "verification_scope": "Manually transcribed and visually checked against the supplied image. Current trading status, administrative districts and map locations not independently verified.",
+  "stores": [
+    {
+      "id": 1,
+      "name_zh": "小屋苏州（山塘）",
+      "label_en": "Xiaowu — Suzhou (Shantang)",
+      "address_zh": "苏州市姑苏区山塘街504号C201室"
+    },
+    {
+      "id": 2,
+      "name_zh": "小屋苏州（园区）",
+      "label_en": "Xiaowu — Suzhou (Industrial Park)",
+      "address_zh": "苏州市吴中区现代大道1699号印象城一楼沿河商铺"
+    },
+    {
+      "id": 3,
+      "name_zh": "小屋武汉（光谷）",
+      "label_en": "Xiaowu — Wuhan (Optics Valley)",
+      "address_zh": "武汉市洪山区光谷法国风情街1号楼H1109-10"
+    },
+    {
+      "id": 4,
+      "name_zh": "小屋武汉（汉口）",
+      "label_en": "Xiaowu — Wuhan (Hankou)",
+      "address_zh": "武汉市江汉区江汉路61号三联书店2楼"
+    },
+    {
+      "id": 5,
+      "name_zh": "小屋武汉（武昌）",
+      "label_en": "Xiaowu — Wuhan (Wuchang)",
+      "address_zh": "武汉市武昌区民主路24号武昌古城斗级营街区A区2-2栋（近户部巷）"
+    },
+    {
+      "id": 6,
+      "name_zh": "小屋长沙",
+      "label_en": "Xiaowu — Changsha",
+      "address_zh": "长沙市岳麓区麓山南路236号LG层01-002（河西大学城）"
+    },
+    {
+      "id": 7,
+      "name_zh": "小屋济南",
+      "label_en": "Xiaowu — Jinan",
+      "address_zh": "济南市历下区宽厚里二期5号楼116（黑虎泉公交站旁巷内20米）"
+    },
+    {
+      "id": 8,
+      "name_zh": "小屋青岛",
+      "label_en": "Xiaowu — Qingdao",
+      "address_zh": "青岛市市南区闽江二路33号"
+    },
+    {
+      "id": 9,
+      "name_zh": "小屋临沂",
+      "label_en": "Xiaowu — Linyi",
+      "address_zh": "临沂市兰山区聚才三路上河金街S068（万达1号门西侧，金街二楼第1家）"
+    },
+    {
+      "id": 10,
+      "name_zh": "小屋郑州",
+      "label_en": "Xiaowu — Zhengzhou",
+      "address_zh": "郑州市金水区农科路酒吧街33号嘉辰时代公寓1号楼1层104"
+    },
+    {
+      "id": 11,
+      "name_zh": "小屋西安（南门）",
+      "label_en": "Xiaowu — Xi’an (South Gate)",
+      "address_zh": "西安市碑林区南门里顺城南路西段（沿城墙向西50米）"
+    },
+    {
+      "id": 12,
+      "name_zh": "小屋西安（曲江）",
+      "label_en": "Xiaowu — Xi’an (Qujiang)",
+      "address_zh": "西安市雁塔区大唐不夜城壹洋堂教育Mall东门一楼"
+    },
+    {
+      "id": 13,
+      "name_zh": "小屋合肥",
+      "label_en": "Xiaowu — Hefei",
+      "address_zh": "合肥市包河区罍街东区酒吧街6#113"
+    },
+    {
+      "id": 14,
+      "name_zh": "小屋南昌",
+      "label_en": "Xiaowu — Nanchang",
+      "address_zh": "南昌市西湖区船山路和直冲街交叉口万寿宫历史文化街区广润门路1号"
+    },
+    {
+      "id": 15,
+      "name_zh": "小屋福州",
+      "label_en": "Xiaowu — Fuzhou",
+      "address_zh": "福州市仓山区仓前路7号（烟台山佛寺巷）M15-L2"
+    },
+    {
+      "id": 16,
+      "name_zh": "小屋成都（奎星楼）",
+      "label_en": "Xiaowu — Chengdu (Kuixinglou)",
+      "address_zh": "成都市青羊区奎星楼街16号附7号"
+    },
+    {
+      "id": 17,
+      "name_zh": "小屋成都（望平）",
+      "label_en": "Xiaowu — Chengdu (Wangping)",
+      "address_zh": "成都市成华区望平街159号"
+    },
+    {
+      "id": 18,
+      "name_zh": "小屋成都（玉林）",
+      "label_en": "Xiaowu — Chengdu (Yulin)",
+      "address_zh": "成都市武侯区玉林西路167附10号"
+    },
+    {
+      "id": 19,
+      "name_zh": "小屋成都（铁像寺）",
+      "label_en": "Xiaowu — Chengdu (Tiexiangsi)",
+      "address_zh": "成都市高新区盛安街356号"
+    },
+    {
+      "id": 20,
+      "name_zh": "小屋绵阳",
+      "label_en": "Xiaowu — Mianyang",
+      "address_zh": "绵阳市涪城区剑南路西段43-10号（长虹国际城1期对面）"
+    },
+    {
+      "id": 21,
+      "name_zh": "小屋重庆（观音桥）",
+      "label_en": "Xiaowu — Chongqing (Guanyinqiao)",
+      "address_zh": "重庆市江北区北城天街4号观音桥新港城二层7号"
+    },
+    {
+      "id": 22,
+      "name_zh": "小屋重庆（十八梯）",
+      "label_en": "Xiaowu — Chongqing (Shibati)",
+      "address_zh": "重庆市渝中区十八梯传统风貌区B6栋-3-1"
+    },
+    {
+      "id": 23,
+      "name_zh": "小屋贵阳",
+      "label_en": "Xiaowu — Guiyang",
+      "address_zh": "贵阳市南明区青云路1号（金熙府）创艺时代主城1层25号"
+    },
+    {
+      "id": 24,
+      "name_zh": "小屋大理",
+      "label_en": "Xiaowu — Dali",
+      "address_zh": "大理白族自治州大理古城人民路21号"
+    },
+    {
+      "id": 25,
+      "name_zh": "小屋青年公园",
+      "label_en": "Xiaowu — Youth Park",
+      "address_zh": "大理白族自治州唐家村23号阳和十三组"
+    },
+    {
+      "id": 26,
+      "name_zh": "小屋丽江",
+      "label_en": "Xiaowu — Lijiang",
+      "address_zh": "丽江市古城区丽江古城五一街文治巷80号"
+    },
+    {
+      "id": 27,
+      "name_zh": "小屋江南",
+      "label_en": "Xiaowu — Jiangnan (Xitang)",
+      "address_zh": "嘉兴市嘉善县西塘古镇景区建新路21-22号"
+    },
+    {
+      "id": 28,
+      "name_zh": "小屋阳朔",
+      "label_en": "Xiaowu — Yangshuo",
+      "address_zh": "桂林市阳朔县桂花路阳光100B栋108店铺"
+    }
+  ]
+}

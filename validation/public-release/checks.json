@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-05",
+  "distribution": "first-public-candidate",
+  "package_version": "0.2.1",
+  "engine_version": "0.2.0",
+  "sanitized": true,
+  "environment": {
+    "os": "macOS 27.0.1 arm64",
+    "python": "3.11.18",
+    "Pillow": "13.0.0",
+    "numpy": "2.3.5",
+    "fonttools": "4.61.1",
+    "ffmpeg": "9.0.2"
+  },
+  "evidence": {
+    "fresh_venv_install": "passed; python3 launcher selected installed Python 3.11; packages installed from cache",
+    "tests": {
+      "passed": 28,
+      "failed": 0
+    },
+    "smoke": {
+      "passed": true,
+      "cases": [
+        "city-water",
+        "cart-shipping"
+      ],
+      "spec": "2 seconds; 320x180; 12fps; water audio plus silent loop"
+    },
+    "public_showcase_browser": "Three posters inspected, three native players observed playing; durations 30/34/40; no media error. This check was not a new full viewing or listening review.",
+    "images_metadata": {
+      "inspected": 42,
+      "unexpected_text_or_exif": 0
+    },
+    "audio_video_metadata": "Only container, codec and handler metadata observed; no personal tags found.",
+    "full_length_rerun": {
+      "topic": "cart-shipping",
+      "frames": 960,
+      "duration": 40,
+      "spec": "1920x1080 24fps silent",
+      "verify": {
+        "passed": true,
+        "checks": {
+          "frame_count": true,
+          "dimensions": true,
+          "fps": true,
+          "duration": true,
+          "audio_presence": true,
+          "audio_duration": true,
+          "full_decode": true
+        },
+        "video_sha256": "d98e2795ded5499f4e39d0baf56f9406135b3cf8de658df8b43acce1ef02c47b",
+        "decoded_sample_times": [
+          1.5,
+          5.5,
+          8.5,
+          12,
+          14.5,
+          19,
+          21.5,
+          26,
+          28.5,
+          33,
+          34.5,
+          38.5
+        ],
+        "scope": "完整解码、帧数/尺寸/时长/音轨核对，抽样帧供人工审看；不自动判定隐喻成立或听感合格"
+      },
+      "matches_existing_mp4": true
+    }
+  },
+  "media": [
+    {
+      "topic": "city-water",
+      "sha256": "249517d5b22d118df843c9c88e4525e7a06c372864290fe3852f3d92cba0059f",
+      "unchanged_from_internal_v021": true,
+      "full_decode_rechecked": true,
+      "expected": {
+        "frames": 720,
+        "fps": 24,
+        "duration": 30,
+        "width": 1920,
+        "height": 1080,
+        "audio": true
+      }
+    },
+    {
+      "topic": "learning-feedback",
+      "sha256": "e4e4868437bda4ba9a48e2b9afa757732c25142f37a45a84711782077ed52fff",
+      "unchanged_from_internal_v021": true,
+      "full_decode_rechecked": true,
+      "expected": {
+        "frames": 816,
+        "fps": 24,
+        "duration": 34,
+        "width": 1920,
+        "height": 1080,
+        "audio": false
+      }
+    },
+    {
+      "topic": "cart-shipping",
+      "sha256": "d98e2795ded5499f4e39d0baf56f9406135b3cf8de658df8b43acce1ef02c47b",
+      "unchanged_from_internal_v021": true,
+      "full_decode_rechecked": true,
+      "expected": {
+        "frames": 960,
+        "fps": 24,
+        "duration": 40,
+        "width": 1920,
+        "height": 1080,
+        "audio": false
+      }
+    }
+  ],
+  "scope": "Sanitized current release preparation summary; not a raw terminal log, legal certification, cross-platform result or human novice trial.",
+  "license_and_name_revision": {
+    "date": "2026-12-05",
+    "scope": "Name and noncommercial license revision; no engine, runtime configuration or media changes.",
+    "source_available": true,
+    "public_files": 129,
+    "assets_checked": 49,
+    "runtime_and_media_unchanged_from_commit": "8b8d680caef4830ee435f4a315909e011ca8a7e5",
+    "license_texts": {
+      "licenses/PolyForm-Noncommercial-1.0.0.md": "c0ea4a896d2c8c394b29f9427589996db826cd501c512279ff0ed3ef48fabbe5",
+      "licenses/CC-BY-NC-4.0.txt": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0"
+    },
+    "publication": "paused; no remote or Git tag created"
+  },
+  "brand_revision": {
+    "date": "2026-12-06",
+    "display_name": "小屋有画 DBDXW",
+    "repository_name": "spatial-story-kit-DBDXW",
+    "old_display_name_occurrences_in_public_tree": 0,
+    "bilingual_pairs": 8,
+    "tests": {
+      "passed": 28,
+      "failed": 0
+    },
+    "doctor": "passed on existing macOS/Python 3.11.18 environment",
+    "browser": "Both local gallery layouts inspected; Chinese -> English -> Chinese navigation passed. New branding and introduction visible.",
+    "unchanged_runtime_assets_and_license_texts_from": "f530bcbbb7f116f744b0f9782fa243d4e0487709",
+    "publication": "paused; no remotes, push, release or Git tags",
+    "scope": "Self-review; no new full render, listening review or cross-platform validation."
+  }
+}

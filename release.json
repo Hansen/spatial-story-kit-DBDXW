@@ -1,0 +1,62 @@
+{
+  "package_version": "0.2.1",
+  "render_engine_version": "0.2.0",
+  "distribution": "private-pr-candidate",
+  "output_directories": [
+    "city-water",
+    "learning-feedback",
+    "cart-shipping"
+  ],
+  "documentation_entrypoints": [
+    ".github/ISSUE_TEMPLATE/bug.md",
+    ".github/ISSUE_TEMPLATE/new-topic.md",
+    ".github/PULL_REQUEST_TEMPLATE.md",
+    "CHANGELOG.md",
+    "CONFIGURATION.md",
+    "CONTRIBUTING.en.md",
+    "CONTRIBUTING.md",
+    "CREDITS.en.md",
+    "CREDITS.md",
+    "LEARNING-LOOP.md",
+    "LICENSING.en.md",
+    "LICENSING.md",
+    "LIMITATIONS.en.md",
+    "LIMITATIONS.md",
+    "NOTICE.md",
+    "PROJECT.en.md",
+    "PROJECT.md",
+    "PUBLISHING.md",
+    "README.en.md",
+    "README.md",
+    "RELEASE-NOTES.md",
+    "RULES.md",
+    "SECURITY.md",
+    "START-HERE.en.md",
+    "START-HERE.md",
+    "VALIDATION.md",
+    "XIAOWU.en.md",
+    "XIAOWU.md",
+    "validation/independent-onboarding/CASE.md",
+    "validation/independent-onboarding/LAYOUT.md",
+    "validation/learning-feedback/CASE.md"
+  ],
+  "note": "公开整理版：媒体和引擎沿用 v0.2.1；原始私人日志不随包分发，证据摘要明确标注脱敏。",
+  "public_manifest": "public-files.json",
+  "repository_name": "spatial-story-kit-DBDXW",
+  "target_owner": "Hansen",
+  "display_name": "小屋有画 DBDXW",
+  "licensing": {
+    "model": "source-available-noncommercial",
+    "software": "PolyForm-Noncommercial-1.0.0",
+    "documentation_and_original_media": "CC-BY-NC-4.0",
+    "fonts": "OFL-1.1",
+    "scope": "LICENSE",
+    "guide_zh": "LICENSING.md",
+    "guide_en": "LICENSING.en.md"
+  },
+  "publication": {
+    "visibility": "private",
+    "review_branch": "codex/first-public-review",
+    "public_release": "awaiting-user-approval"
+  }
+}

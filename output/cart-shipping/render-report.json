@@ -1,0 +1,43 @@
+{
+  "template_version": "0.2.0",
+  "config_sha256": "f4dd8df5c772590fdcefaeb66a26190f827566e1204f1854961232e2a6d8d8b1",
+  "video_sha256": "d98e2795ded5499f4e39d0baf56f9406135b3cf8de658df8b43acce1ef02c47b",
+  "engine_sha256": "0244621fae0b912c19524bf0e61a01bc0ed120dd49b705c4b7cc70a463a2e56b",
+  "requirements_sha256": "cc15be213b378a921d25285e9db991a470fc5c720de289951101502bf3acf2cf",
+  "assets": {
+    "../assets/fonts/SourceHanSansSC-Light.otf": {
+      "sha256": "b6dfc945aae0daf9b15019f59c2f7b18d17da3b92f00c3ec32fb5f0333696d9c",
+      "bytes": 16460112
+    },
+    "../assets/fonts/SourceHanSansSC-Regular.otf": {
+      "sha256": "f1d8611151880c6c336aabeac4640ef434fa13cbfbf1ffe82d0a71b2a5637256",
+      "bytes": 16529832
+    }
+  },
+  "preflight": {
+    "frames_checked": 960,
+    "text_instances_checked": 9432,
+    "minimum_text_margin_design_px": 50,
+    "glyph_coverage_passed": true
+  },
+  "expected": {
+    "frames": 960,
+    "fps": 24,
+    "duration": 40,
+    "width": 1920,
+    "height": 1080,
+    "audio": false
+  },
+  "environment": {
+    "python": "3.11.18 (main, Oct 25 2026, 19:41:29) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "pillow": "13.0.0",
+    "numpy": "2.3.5",
+    "ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "limits": [
+    "2.5D，非三维/流体模拟",
+    "自动检查不等于用户视觉或听觉验收"
+  ],
+  "snapshot_sha256": "f4dd8df5c772590fdcefaeb66a26190f827566e1204f1854961232e2a6d8d8b1"
+}

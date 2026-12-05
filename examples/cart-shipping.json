@@ -1,0 +1,1192 @@
+{
+  "schema_version": 1,
+  "name": "购物车漏算运费的缺陷修复 · CART-01",
+  "output": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "crf": 18
+  },
+  "palette": {
+    "ink": "#243544",
+    "flow": "#27847f",
+    "accent": "#c5683c",
+    "paper": "#faf8f3",
+    "muted": "#75818a",
+    "tank": "#cddbdc",
+    "water": "#55b8c9",
+    "shadow": "#dddcd5",
+    "board": "#e9e8e1"
+  },
+  "fonts": {
+    "title": {
+      "file": "../assets/fonts/SourceHanSansSC-Light.otf",
+      "index": 0
+    },
+    "body": {
+      "file": "../assets/fonts/SourceHanSansSC-Regular.otf",
+      "index": 0
+    }
+  },
+  "scene": {
+    "relation": "loop",
+    "plate": null,
+    "objects": [
+      {
+        "id": "station-1",
+        "name": "复现",
+        "anchor": [
+          510,
+          465
+        ],
+        "shapes": [
+          {
+            "type": "rectangle",
+            "box": [
+              260,
+              353,
+              760,
+              577
+            ],
+            "fill": "board",
+            "radius": 12
+          },
+          {
+            "type": "rectangle",
+            "box": [
+              272,
+              365,
+              748,
+              565
+            ],
+            "fill": "paper",
+            "radius": 6
+          },
+          {
+            "type": "rectangle",
+            "box": [
+              272,
+              365,
+              748,
+              383
+            ],
+            "fill": "shadow",
+            "radius": 2
+          },
+          {
+            "type": "ellipse",
+            "box": [
+              284,
+              370,
+              292,
+              378
+            ],
+            "fill": "muted"
+          },
+          {
+            "type": "ellipse",
+            "box": [
+              302,
+              370,
+              310,
+              378
+            ],
+            "fill": "muted"
+          },
+          {
+            "type": "ellipse",
+            "box": [
+              320,
+              370,
+              328,
+              378
+            ],
+            "fill": "muted"
+          }
+        ]
+      },
+      {
+        "id": "station-2",
+        "name": "定位",
+        "anchor": [
+          1380,
+          465
+        ],
+        "shapes": [
+          {
+            "type": "rectangle",
+            "box": [
+              1130,
+              353,
+              1630,
+              577
+            ],
+            "fill": "board",
+            "radius": 12
+          },
+          {
+            "type": "rectangle",
+            "box": [
+              1142,
+              365,
+              1618,
+              565
+            ],
+            "fill": "paper",
+            "radius": 6
+          },
+          {
+            "type": "rectangle",
+            "box": [
+              1142,
+              365,
+              1618,
+              383
+            ],
+            "fill": "shadow",
+            "radius": 2
+          },
+          {
+            "type": "ellipse",
+            "box": [
+              1154,
+              370,
+              1162,
+              378
+            ],
+            "fill": "muted"
+          },
+          {
+            "type": "ellipse",
+            "box": [
+              1172,
+              370,
+              1180,
+              378
+            ],
+            "fill": "muted"
+          },
+          {
+            "type": "ellipse",
+            "box": [
+              1190,
+              370,
+              1198,
+              378
+            ],
+            "fill": "muted"
+          }
+        ]
+      },
+      {
+        "id": "station-3",
+        "name": "修改",
+        "anchor": [
+          1380,
+          780
+        ],
+        "shapes": [
+          {
+            "type": "rectangle",
+            "box": [
+              1130,
+              668,
+              1630,
+              892
+            ],
+            "fill": "board",
+            "radius": 12
+          },
+          {
+            "type": "rectangle",
+            "box": [
+              1142,
+              680,
+              1618,
+              880
+            ],
+            "fill": "paper",
+            "radius": 6
+          },
+          {
+            "type": "rectangle",
+            "box": [
+              1142,
+              680,
+              1618,
+              698
+            ],
+            "fill": "shadow",
+            "radius": 2
+          },
+          {
+            "type": "ellipse",
+            "box": [
+              1154,
+              685,
+              1162,
+              693
+            ],
+            "fill": "muted"
+          },
+          {
+            "type": "ellipse",
+            "box": [
+              1172,
+              685,
+              1180,
+              693
+            ],
+            "fill": "muted"
+          },
+          {
+            "type": "ellipse",
+            "box": [
+              1190,
+              685,
+              1198,
+              693
+            ],
+            "fill": "muted"
+          }
+        ]
+      },
+      {
+        "id": "station-4",
+        "name": "回归",
+        "anchor": [
+          510,
+          780
+        ],
+        "shapes": [
+          {
+            "type": "rectangle",
+            "box": [
+              260,
+              668,
+              760,
+              892
+            ],
+            "fill": "board",
+            "radius": 12
+          },
+          {
+            "type": "rectangle",
+            "box": [
+              272,
+              680,
+              748,
+              880
+            ],
+            "fill": "paper",
+            "radius": 6
+          },
+          {
+            "type": "rectangle",
+            "box": [
+              272,
+              680,
+              748,
+              698
+            ],
+            "fill": "shadow",
+            "radius": 2
+          },
+          {
+            "type": "ellipse",
+            "box": [
+              284,
+              685,
+              292,
+              693
+            ],
+            "fill": "muted"
+          },
+          {
+            "type": "ellipse",
+            "box": [
+              302,
+              685,
+              310,
+              693
+            ],
+            "fill": "muted"
+          },
+          {
+            "type": "ellipse",
+            "box": [
+              320,
+              685,
+              328,
+              693
+            ],
+            "fill": "muted"
+          }
+        ]
+      },
+      {
+        "id": "cart-01",
+        "name": "同一张订单 CART-01",
+        "anchor": [
+          510,
+          640
+        ],
+        "motion": [
+          {
+            "time": 0.0,
+            "xy": [
+              510,
+              640
+            ]
+          },
+          {
+            "time": 4.0,
+            "xy": [
+              510,
+              640
+            ]
+          },
+          {
+            "time": 7.0,
+            "xy": [
+              510,
+              465
+            ]
+          },
+          {
+            "time": 11.0,
+            "xy": [
+              510,
+              465
+            ]
+          },
+          {
+            "time": 13.0,
+            "xy": [
+              1380,
+              465
+            ]
+          },
+          {
+            "time": 18.0,
+            "xy": [
+              1380,
+              465
+            ]
+          },
+          {
+            "time": 20.0,
+            "xy": [
+              1380,
+              780
+            ]
+          },
+          {
+            "time": 25.0,
+            "xy": [
+              1380,
+              780
+            ]
+          },
+          {
+            "time": 27.0,
+            "xy": [
+              510,
+              780
+            ]
+          },
+          {
+            "time": 32.0,
+            "xy": [
+              510,
+              780
+            ]
+          },
+          {
+            "time": 34.0,
+            "xy": [
+              510,
+              465
+            ]
+          },
+          {
+            "time": 35.0,
+            "xy": [
+              510,
+              465
+            ]
+          },
+          {
+            "time": 37.0,
+            "xy": [
+              510,
+              640
+            ]
+          },
+          {
+            "time": 40.0,
+            "xy": [
+              510,
+              640
+            ]
+          }
+        ],
+        "shapes": []
+      }
+    ],
+    "flat_path": [
+      [
+        510,
+        640
+      ],
+      [
+        1380,
+        640
+      ],
+      [
+        1380,
+        680
+      ],
+      [
+        510,
+        680
+      ],
+      [
+        510,
+        640
+      ]
+    ],
+    "path": [
+      [
+        510,
+        465
+      ],
+      [
+        1380,
+        465
+      ],
+      [
+        1380,
+        780
+      ],
+      [
+        510,
+        780
+      ],
+      [
+        510,
+        465
+      ]
+    ],
+    "line_width": 5,
+    "surface": {
+      "cycle_seconds": 3,
+      "strength": 0,
+      "regions": [],
+      "ripples": []
+    },
+    "token": {
+      "object": "cart-01",
+      "size": [
+        460,
+        186
+      ],
+      "states": [
+        {
+          "time": 0.0,
+          "id": "attempt",
+          "color": "muted"
+        },
+        {
+          "time": 13.0,
+          "id": "feedback",
+          "color": "accent"
+        },
+        {
+          "time": 20.0,
+          "id": "revision",
+          "color": "flow"
+        },
+        {
+          "time": 27.0,
+          "id": "retest",
+          "color": "ink"
+        }
+      ]
+    }
+  },
+  "timeline": {
+    "duration": 40,
+    "plate_in": [
+      4.0,
+      7.0
+    ],
+    "plate_out": [
+      35.0,
+      37.0
+    ],
+    "morph_in": [
+      4.0,
+      7.0
+    ],
+    "morph_out": [
+      35.0,
+      37.0
+    ],
+    "line_out": [
+      6.0,
+      7.0
+    ],
+    "line_in": [
+      34.0,
+      35.0
+    ],
+    "camera": [
+      {
+        "time": 0.0,
+        "view": [
+          1,
+          960,
+          540
+        ]
+      },
+      {
+        "time": 40.0,
+        "view": [
+          1,
+          960,
+          540
+        ]
+      }
+    ]
+  },
+  "texts": [
+    {
+      "id": "eyebrow",
+      "text": "缺陷修复  /  CART-01",
+      "at": [
+        0.0,
+        40.0
+      ],
+      "size": 24,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0,
+        0
+      ],
+      "xy": [
+        124,
+        72
+      ]
+    },
+    {
+      "id": "opening-1",
+      "text": "商品算对了，",
+      "at": [
+        0.0,
+        4.4
+      ],
+      "size": 88,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0,
+        0.45
+      ],
+      "xy": [
+        120,
+        158
+      ]
+    },
+    {
+      "id": "opening-2",
+      "text": "总价为什么少了？",
+      "at": [
+        0.0,
+        4.4
+      ],
+      "size": 88,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0,
+        0.45
+      ],
+      "xy": [
+        120,
+        270
+      ]
+    },
+    {
+      "id": "title-0",
+      "text": "先复现这张订单",
+      "at": [
+        7.0,
+        12.5
+      ],
+      "size": 74,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        120,
+        148
+      ]
+    },
+    {
+      "id": "sub-0",
+      "text": "商品小计 158 元，加上运费 12 元，应付 170 元。",
+      "at": [
+        7.0,
+        12.5
+      ],
+      "size": 31,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        124,
+        252
+      ]
+    },
+    {
+      "id": "title-1",
+      "text": "少掉的，恰好是运费",
+      "at": [
+        13.0,
+        18.5
+      ],
+      "size": 74,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        120,
+        148
+      ]
+    },
+    {
+      "id": "sub-1",
+      "text": "旧公式只返回 subtotal，漏掉了 shippingFee。",
+      "at": [
+        13.0,
+        18.5
+      ],
+      "size": 31,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        124,
+        252
+      ]
+    },
+    {
+      "id": "title-2",
+      "text": "把运费加回总价",
+      "at": [
+        20.0,
+        25.7
+      ],
+      "size": 74,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        120,
+        148
+      ]
+    },
+    {
+      "id": "sub-2",
+      "text": "修改返回值：商品小计 + 运费。",
+      "at": [
+        20.0,
+        25.7
+      ],
+      "size": 31,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        124,
+        252
+      ]
+    },
+    {
+      "id": "title-3",
+      "text": "原订单与免邮单，一起复验",
+      "at": [
+        27.0,
+        34.7
+      ],
+      "size": 68,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        120,
+        148
+      ]
+    },
+    {
+      "id": "sub-3",
+      "text": "原订单得到 170 元；运费为 0 时，仍为 158 元。",
+      "at": [
+        27.0,
+        34.7
+      ],
+      "size": 31,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        124,
+        252
+      ]
+    },
+    {
+      "id": "closing-1",
+      "text": "补上运费，",
+      "at": [
+        36.0,
+        40.0
+      ],
+      "size": 88,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.4,
+        0
+      ],
+      "xy": [
+        120,
+        158
+      ]
+    },
+    {
+      "id": "closing-2",
+      "text": "再让测试守住它。",
+      "at": [
+        36.0,
+        40.0
+      ],
+      "size": 88,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.4,
+        0
+      ],
+      "xy": [
+        120,
+        270
+      ]
+    },
+    {
+      "id": "station-label-0",
+      "text": "01  复现订单",
+      "at": [
+        6.8,
+        35.3
+      ],
+      "size": 29,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        265,
+        303
+      ]
+    },
+    {
+      "id": "station-label-1",
+      "text": "02  定位漏项",
+      "at": [
+        6.8,
+        35.3
+      ],
+      "size": 29,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        1135,
+        303
+      ]
+    },
+    {
+      "id": "station-label-2",
+      "text": "03  修正公式",
+      "at": [
+        6.8,
+        35.3
+      ],
+      "size": 29,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        1135,
+        908
+      ]
+    },
+    {
+      "id": "station-label-3",
+      "text": "04  回归验证",
+      "at": [
+        6.8,
+        35.3
+      ],
+      "size": 29,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.35,
+        0.35
+      ],
+      "xy": [
+        265,
+        908
+      ]
+    },
+    {
+      "id": "card-id",
+      "text": "订单 CART-01",
+      "at": [
+        0.0,
+        40.0
+      ],
+      "size": 21,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0,
+        0
+      ],
+      "object": "cart-01",
+      "offset": [
+        -183,
+        -65
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-main-0",
+      "text": "结算显示 158 元",
+      "at": [
+        0.0,
+        13.0
+      ],
+      "size": 32,
+      "font": "body",
+      "color": "ink",
+      "fade": [
+        0,
+        0
+      ],
+      "object": "cart-01",
+      "offset": [
+        -183,
+        -23
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-detail-0",
+      "text": "商品 158 元 · 运费 12 元",
+      "at": [
+        0.0,
+        13.0
+      ],
+      "size": 24,
+      "font": "body",
+      "color": "ink",
+      "fade": [
+        0,
+        0
+      ],
+      "object": "cart-01",
+      "offset": [
+        -183,
+        43
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-main-1",
+      "text": "应付 170，实际 158",
+      "at": [
+        13.0,
+        20.0
+      ],
+      "size": 32,
+      "font": "body",
+      "color": "accent",
+      "fade": [
+        0,
+        0
+      ],
+      "object": "cart-01",
+      "offset": [
+        -183,
+        -23
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-detail-1",
+      "text": "差额 12 元：运费未计入",
+      "at": [
+        13.0,
+        20.0
+      ],
+      "size": 24,
+      "font": "body",
+      "color": "accent",
+      "fade": [
+        0,
+        0
+      ],
+      "object": "cart-01",
+      "offset": [
+        -183,
+        43
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-main-2",
+      "text": "subtotal + shippingFee",
+      "at": [
+        20.0,
+        27.0
+      ],
+      "size": 29,
+      "font": "body",
+      "color": "flow",
+      "fade": [
+        0,
+        0
+      ],
+      "object": "cart-01",
+      "offset": [
+        -183,
+        -23
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-detail-2",
+      "text": "158 + 12 = 170 元",
+      "at": [
+        20.0,
+        27.0
+      ],
+      "size": 24,
+      "font": "body",
+      "color": "flow",
+      "fade": [
+        0,
+        0
+      ],
+      "object": "cart-01",
+      "offset": [
+        -183,
+        43
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-main-3",
+      "text": "再次结算 170 元",
+      "at": [
+        27.0,
+        40.0
+      ],
+      "size": 32,
+      "font": "body",
+      "color": "ink",
+      "fade": [
+        0,
+        0
+      ],
+      "object": "cart-01",
+      "offset": [
+        -183,
+        -23
+      ],
+      "leader": false
+    },
+    {
+      "id": "card-detail-3",
+      "text": "运费 12 元已计入总价",
+      "at": [
+        27.0,
+        40.0
+      ],
+      "size": 24,
+      "font": "body",
+      "color": "ink",
+      "fade": [
+        0,
+        0
+      ],
+      "object": "cart-01",
+      "offset": [
+        -183,
+        43
+      ],
+      "leader": false
+    },
+    {
+      "id": "opening-note",
+      "text": "两件商品，每件 79 元。",
+      "at": [
+        0.0,
+        4.0
+      ],
+      "size": 32,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0,
+        0.35
+      ],
+      "xy": [
+        1100,
+        480
+      ]
+    },
+    {
+      "id": "closing-note-1",
+      "text": "158 → 170 元",
+      "at": [
+        37.0,
+        40.0
+      ],
+      "size": 62,
+      "font": "title",
+      "color": "ink",
+      "fade": [
+        0.3,
+        0
+      ],
+      "xy": [
+        1100,
+        550
+      ]
+    },
+    {
+      "id": "closing-note-2",
+      "text": "同一张订单，修复后重新核对。",
+      "at": [
+        37.0,
+        40.0
+      ],
+      "size": 30,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0.3,
+        0
+      ],
+      "xy": [
+        1104,
+        740
+      ]
+    },
+    {
+      "id": "disclosure",
+      "text": "虚构订单 · 修复过程示意 · 无声样片",
+      "at": [
+        0.0,
+        40.0
+      ],
+      "size": 23,
+      "font": "body",
+      "color": "muted",
+      "fade": [
+        0,
+        0
+      ],
+      "xy": [
+        124,
+        1000
+      ]
+    },
+    {
+      "id": "opening-shipping",
+      "text": "另收运费 12 元。",
+      "at": [
+        0,
+        4
+      ],
+      "size": 32,
+      "font": "body",
+      "color": "accent",
+      "fade": [
+        0,
+        0.35
+      ],
+      "xy": [
+        1100,
+        535
+      ]
+    }
+  ],
+  "audio": {
+    "mode": "none"
+  },
+  "qa": {
+    "safe_margin": 45,
+    "sample_times": [
+      1.5,
+      5.5,
+      8.5,
+      12,
+      14.5,
+      19,
+      21.5,
+      26,
+      28.5,
+      33,
+      34.5,
+      38.5
+    ]
+  }
+}
