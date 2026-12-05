@@ -72,7 +72,8 @@ Windows PowerShell 用 `py scripts/setup_env.py`，其余命令将 `.venv/bin/py
 
 **特别感谢大冰老师提供《画风包升级套件》及关键方法支持。没有老师的帮助，我们无法把最初的画风拆解推进到今天这一步。** 换题验证、验收闭环、规则证据与持续复验，帮助我们将分析落实为可以运行、检查和维护的模板。我们希望通过非商用公开分享，把学到的方法与实践中的失败、修正一起分享出去。详见 [贡献与致谢](CREDITS.md)。
 
-方法支持：[大冰](https://github.com/dabingfy-dot) · 老师的开源项目：[一人成队 · Solo to Team](https://github.com/dabingfy-dot/solo-to-team-skills#%E4%B8%80%E4%BA%BA%E6%88%90%E9%98%9F--solo-to-team)。
+方法支持：[大冰](https://github.com/dabingfy-dot)<br>
+老师的开源项目：[一人成队 · Solo to Team](https://github.com/dabingfy-dot/solo-to-team-skills#%E4%B8%80%E4%BA%BA%E6%88%90%E9%98%9F--solo-to-team)。
 
 项目发起与维护：**张怀森（大冰的小屋）**。[小屋介绍与门店地址](XIAOWU.md)。代码、配置、说明与检查由 AI 助手辅助制作。
 

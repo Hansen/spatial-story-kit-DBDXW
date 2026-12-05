@@ -79,7 +79,8 @@ The next priorities are cross-platform reproduction and real human-beginner tria
 
 **We are deeply grateful to Dabing for the Style Pack Upgrade Kit and the essential methods it provided. Without that support, we could not have brought our initial style analysis to this stage.** Topic-transfer tests, acceptance loops, rule evidence and revalidation helped us turn observations into runnable, checkable and maintainable templates. We hope to share what we learned, including the failures and corrections. [Full acknowledgments](CREDITS.en.md)
 
-Methodological support: **[Dabing / 大冰](https://github.com/dabingfy-dot)** · His open-source project: **[Solo to Team · 一人成队](https://github.com/dabingfy-dot/solo-to-team-skills)**.
+Methodological support: **[Dabing / 大冰](https://github.com/dabingfy-dot)**<br>
+His open-source project: **[Solo to Team · 一人成队](https://github.com/dabingfy-dot/solo-to-team-skills)**.
 
 Project initiation and maintenance: **Zhang Huaisen (Dabing’s Xiaowu / 张怀森（大冰的小屋）)**. [About Xiaowu and its supplied venue list](XIAOWU.en.md). AI assistants helped implement, document and verify the project.
 
